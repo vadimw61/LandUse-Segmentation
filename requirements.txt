@@ -1,0 +1,12 @@
+tensorflow
+segmentation-models
+opencv-python
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+numpy<2.0
+pillow
+matplotlib
+pandas
