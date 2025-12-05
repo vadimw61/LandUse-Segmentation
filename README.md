@@ -98,3 +98,5 @@ python -m uvicorn api.main:app --reload
 streamlit run ui/app.py
 ```
 *Сайт автоматически откроется в браузере по адресу: `http://localhost:8501`*
+
+"⚠️ **Важно:** Скачайте файл модели [по этой ссылке](https://drive.google.com/file/d/1kzsw7VF0Wm3-6yDp5jqMXpmQgk0ibs74/view?usp=sharing) и положите его в папку `models/`."
